@@ -1,0 +1,17 @@
+# Personal Finance Tracker Dependencies
+
+# UI Framework
+customtkinter>=5.0.0
+
+# Data Analysis
+pandas>=1.3.0
+
+# Data Visualization
+matplotlib>=3.5.0
+
+# SQLite is included with Python, no additional package needed
+
+# Optional dependencies for enhanced features
+# Uncomment if needed:
+# plotly>=5.0.0  # For interactive charts
+# pillow>=8.0.0  # For image processing if needed
