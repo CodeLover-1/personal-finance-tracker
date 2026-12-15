@@ -1,4 +1,4 @@
-# Personal Finance Tracker 💰
+# Personal Finance Tracker
 
 A modern, user-friendly desktop application for managing personal finances. Built with Python and CustomTkinter, this application helps you track income, expenses, budgets, and provides insightful financial reports.
 
@@ -205,7 +205,7 @@ Theme options can be configured in the code at the top of `main.py`.
 - Test your changes thoroughly
 
 
-## 🆘 Support
+## Support
 
 If you encounter any issues or have questions:
 
@@ -227,4 +227,4 @@ If you encounter any issues or have questions:
 
 ---
 
-Made with ❤️ by [Hassan Tahir]
+Made with ❤️ by Hassan Tahir
